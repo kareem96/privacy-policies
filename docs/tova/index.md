@@ -1,13 +1,13 @@
 # Privacy Policy — Tova
 
-**Last updated:** November 27, 2026
+**Last updated:** December 2, 2026
 **App:** Tova (`com.kareem.tova`)
 
 Tova ("the App") is an offline-first English learning application for Android. This Privacy Policy explains what information the App processes and how it is handled.
 
 ## Summary
 
-**Your learning data stays on your device.** Tova does not require an account or login, does not collect or sell personal data, and does not include advertising SDKs or behavioral analytics trackers in version 1.0.0.
+**Your learning data stays on your device.** Tova does not require an account or login, does not sell personal data, and does not include advertising SDKs or behavioral analytics trackers in version 1.0.0. To detect and fix unexpected crashes quickly, Tova uses **Firebase Crashlytics** (without Firebase Analytics) solely for encrypted crash reports and technical stability diagnostics.
 
 ## Data stored locally on your device
 
@@ -18,13 +18,23 @@ To provide adaptive spaced repetition (FSRS) and progress tracking, Tova stores 
 
 All data above remains on your device and is permanently removed when you clear app storage or uninstall the App. (If you enable Android system backup on your device, Android may back up standard app settings/database according to your device's backup settings; optional downloaded pronunciation model files are stored in Android's no-backup directory.)
 
+## Crash Reporting (Firebase Crashlytics)
+
+Tova uses **Firebase Crashlytics** (provided by Google LLC, acting as a service provider) without Firebase Analytics solely to diagnose crashes and improve app stability:
+
+- **Data collected automatically on crashes/non-fatal errors:** crash stack traces, technical device/OS diagnostics (such as OS version, device model, app version/environment), and an anonymous Crashlytics installation UUID used to count unique affected installations.
+- **What is NOT sent:** your name, email, account credentials, vocabulary progress, or audio recordings.
+- **Security & use:** data is encrypted in transit (HTTPS/TLS) and is never sold or shared for advertising.
+
 ## Permissions we use and why
 
 - **Microphone (`RECORD_AUDIO`):** Requested **only** when you choose to use Pronunciation Practice or voice input in Daily Speaking / Mini-Dialogues.
   - **Default mode (Android Speech Recognition):** Uses your device's built-in speech recognition service under your OS provider's privacy policy. Tova does not store or upload your voice recordings.
   - **Optional Offline Phoneme Mode:** Audio is recorded temporarily on your device, evaluated 100% locally via an on-device ONNX model, and discarded immediately after scoring. No audio leaves your device.
 - **Notifications (`POST_NOTIFICATIONS`) & Boot Receiver (`RECEIVE_BOOT_COMPLETED`):** Used **only** if you enable Daily Reminder or Evening Reminder in Settings, to schedule local on-device reminders and restore schedules after a device restart or timezone change.
-- **Internet (`INTERNET`):** Used **only** when you explicitly choose to download the optional Offline Pronunciation Package (~361 MB) from static file hosts (Hugging Face for the ONNX phoneme model and GitHub for the CMU Pronouncing Dictionary). No user identifiers, learning progress, or audio are transmitted during this download.
+- **Internet (`INTERNET`):** Used for two purposes:
+  1. Sending encrypted crash logs and stability diagnostics to **Firebase Crashlytics** when unexpected errors occur.
+  2. Downloading the optional Offline Pronunciation Package (~361 MB) from static file hosts (Hugging Face for the ONNX phoneme model and GitHub for the CMU Pronouncing Dictionary) only when you explicitly tap Download. No learning progress or audio are transmitted.
 
 The App does **not** request access to contacts, location, camera, SMS, or external shared storage.
 
@@ -42,20 +52,20 @@ Questions about this Privacy Policy can be sent to: **karimdev96@gmail.com**
 
 ## Policy Updates
 
-This policy may be updated if future versions introduce optional features such as cloud sync, crash reporting, or advertising. Any changes will be reflected in the "Last updated" date above.
+This policy may be updated if future versions introduce optional features such as cloud sync or advertising. Any changes will be reflected in the "Last updated" date above.
 
 ---
 
 # Kebijakan Privasi — Tova (Bahasa Indonesia)
 
-**Terakhir diperbarui:** 27 November 2026
+**Terakhir diperbarui:** 2 Desember 2026
 **Aplikasi:** Tova (`com.kareem.tova`)
 
 Tova ("Aplikasi") adalah aplikasi belajar bahasa Inggris offline-first untuk Android. Kebijakan privasi ini menjelaskan data apa saja yang diproses Aplikasi dan bagaimana data tersebut ditangani.
 
 ## Ringkasan
 
-**Data belajar Anda tetap tersimpan di perangkat Anda.** Tova tidak memerlukan akun atau login, tidak mengumpulkan atau menjual data pribadi, serta tidak memuat SDK iklan maupun pelacak analitik perilaku pada versi 1.0.0.
+**Data belajar Anda tetap tersimpan di perangkat Anda.** Tova tidak memerlukan akun atau login, tidak menjual data pribadi, serta tidak memuat SDK iklan maupun pelacak analitik perilaku pada versi 1.0.0. Untuk mendeteksi dan memperbaiki error dengan cepat, Tova menggunakan **Firebase Crashlytics** (tanpa Firebase Analytics) guna mengirim laporan crash, diagnostik teknis perangkat/OS, dan UUID instalasi Crashlytics anonim secara terenkripsi (HTTPS/TLS).
 
 ## Data yang diproses secara lokal (tidak dikirim ke luar perangkat)
 
@@ -64,11 +74,19 @@ Tova ("Aplikasi") adalah aplikasi belajar bahasa Inggris offline-first untuk And
 
 Seluruh data tersebut tersimpan di database lokal perangkat Anda dan terhapus permanen saat Anda menghapus data aplikasi atau meng-uninstall Aplikasi.
 
+## Laporan Crash (Firebase Crashlytics)
+
+Tova menggunakan **Firebase Crashlytics** (Google LLC sebagai penyedia layanan) tanpa Firebase Analytics semata-mata untuk mendiagnosis crash dan meningkatkan stabilitas Aplikasi:
+
+- **Data teknis yang dikumpulkan saat terjadi crash/error non-fatal:** stack trace crash, diagnostik perangkat/OS (versi OS, model perangkat, versi/environment aplikasi), serta UUID instalasi Crashlytics anonim.
+- **Yang tidak pernah dikirim:** nama, email, progres belajar kosakata, maupun rekaman suara.
+- **Keamanan:** seluruh laporan dikirim terenkripsi (HTTPS/TLS) dan tidak pernah dijual atau dipakai untuk iklan.
+
 ## Izin yang digunakan
 
 - **Mikrofon (`RECORD_AUDIO`):** Hanya diminta saat Anda memakai latihan Pengucapan (Pronunciation) atau input suara di Daily Speaking / Mini-Dialog. Pada mode bawaan, pengenalan suara menggunakan layanan sistem Android sesuai kebijakan penyedia perangkat Anda. Pada mode Paket Fonem Offline opsional, audio dinilai 100% di perangkat dan langsung dihapus setelah penilaian.
 - **Notifikasi (`POST_NOTIFICATIONS`) & Restart otomatis setelah reboot (`RECEIVE_BOOT_COMPLETED`):** Hanya dipakai jika Anda mengaktifkan Pengingat Harian atau Pengingat Malam di Setelan untuk menjadwalkan pengingat lokal.
-- **Internet (`INTERNET`):** Hanya dipakai jika Anda secara eksplisit mengunduh Paket Pengucapan Offline opsional (~361 MB) dari host file statis (Hugging Face dan GitHub untuk CMU Pronouncing Dictionary), tanpa mengirim identitas pengguna maupun rekaman suara.
+- **Internet (`INTERNET`):** Dipakai untuk mengirim laporan crash/diagnostik terenkripsi ke Firebase Crashlytics serta mengunduh Paket Pengucapan Offline opsional (~361 MB) dari host file statis (Hugging Face dan GitHub untuk CMU Pronouncing Dictionary) hanya saat Anda menekan Unduh. Progres belajar dan rekaman suara tidak pernah dikirim.
 
 Aplikasi **tidak meminta** izin lokasi, kamera, kontak, maupun penyimpanan file eksternal.
 
