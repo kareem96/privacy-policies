@@ -1,7 +1,7 @@
 # Privacy Policy — Tova
 
 **Last updated:** December 2, 2026
-**App:** Tova (`com.kareem.tova`)
+**App:** Tova (`com.kdev.lab.tova`)
 
 Tova ("the App") is an offline-first English learning application for Android. This Privacy Policy explains what information the App processes and how it is handled.
 
@@ -59,7 +59,7 @@ This policy may be updated if future versions introduce optional features such a
 # Kebijakan Privasi — Tova (Bahasa Indonesia)
 
 **Terakhir diperbarui:** 2 Desember 2026
-**Aplikasi:** Tova (`com.kareem.tova`)
+**Aplikasi:** Tova (`com.kdev.lab.tova`)
 
 Tova ("Aplikasi") adalah aplikasi belajar bahasa Inggris offline-first untuk Android. Kebijakan privasi ini menjelaskan data apa saja yang diproses Aplikasi dan bagaimana data tersebut ditangani.
 
