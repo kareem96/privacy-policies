@@ -32,9 +32,10 @@ Tova uses **Firebase Crashlytics** (provided by Google LLC, acting as a service 
   - **Default mode (Android Speech Recognition):** Uses your device's built-in speech recognition service under your OS provider's privacy policy. Tova does not store or upload your voice recordings.
   - **Optional Offline Phoneme Mode:** Audio is recorded temporarily on your device, evaluated 100% locally via an on-device ONNX model, and discarded immediately after scoring. No audio leaves your device.
 - **Notifications (`POST_NOTIFICATIONS`) & Boot Receiver (`RECEIVE_BOOT_COMPLETED`):** Used **only** if you enable Daily Reminder or Evening Reminder in Settings, to schedule local on-device reminders and restore schedules after a device restart or timezone change.
-- **Internet (`INTERNET`):** Used for two purposes:
-  1. Sending encrypted crash logs and stability diagnostics to **Firebase Crashlytics** when unexpected errors occur.
-  2. Downloading the optional Offline Pronunciation Package (~361 MB) from static file hosts (Hugging Face for the ONNX phoneme model and GitHub for the CMU Pronouncing Dictionary) only when you explicitly tap Download. No learning progress or audio are transmitted.
+- **Internet (`INTERNET`) & Network State (`ACCESS_NETWORK_STATE`):** Used for three purposes:
+  1. Downloading your chosen language curriculum pack (~700 KB–850 KB compressed) during initial setup, additional languages you choose in Settings, and periodic curriculum updates from static CDN files (Cloudflare Pages) via read-only `GET` requests. No account, identity, or learning progress is sent; once downloaded, all daily study sessions run **100% offline**. `ACCESS_NETWORK_STATE` is used only to check Wi-Fi vs. metered mobile connections so small updates (<2 MB) can apply quietly on Wi-Fi while larger or cellular updates wait for your tap.
+  2. Sending encrypted crash logs and stability diagnostics to **Firebase Crashlytics** when unexpected errors occur.
+  3. Downloading the optional Offline Pronunciation Package (~361 MB) from static file hosts (Hugging Face for the ONNX phoneme model and GitHub for the CMU Pronouncing Dictionary) only when you explicitly tap Download. No learning progress or audio are transmitted.
 
 The App does **not** request access to contacts, location, camera, SMS, or external shared storage.
 
@@ -86,7 +87,7 @@ Tova menggunakan **Firebase Crashlytics** (Google LLC sebagai penyedia layanan) 
 
 - **Mikrofon (`RECORD_AUDIO`):** Hanya diminta saat Anda memakai latihan Pengucapan (Pronunciation) atau input suara di Daily Speaking / Mini-Dialog. Pada mode bawaan, pengenalan suara menggunakan layanan sistem Android sesuai kebijakan penyedia perangkat Anda. Pada mode Paket Fonem Offline opsional, audio dinilai 100% di perangkat dan langsung dihapus setelah penilaian.
 - **Notifikasi (`POST_NOTIFICATIONS`) & Restart otomatis setelah reboot (`RECEIVE_BOOT_COMPLETED`):** Hanya dipakai jika Anda mengaktifkan Pengingat Harian atau Pengingat Malam di Setelan untuk menjadwalkan pengingat lokal.
-- **Internet (`INTERNET`):** Dipakai untuk mengirim laporan crash/diagnostik terenkripsi ke Firebase Crashlytics serta mengunduh Paket Pengucapan Offline opsional (~361 MB) dari host file statis (Hugging Face dan GitHub untuk CMU Pronouncing Dictionary) hanya saat Anda menekan Unduh. Progres belajar dan rekaman suara tidak pernah dikirim.
+- **Internet (`INTERNET`) & Status Jaringan (`ACCESS_NETWORK_STATE`):** Dipakai untuk: (1) mengunduh paket bahasa kurikulum pilihan (~700–850 KB terkompresi) saat persiapan awal, bahasa tambahan di Setelan, serta pembaruan konten berkala dari file statis CDN (Cloudflare Pages) lewat permintaan `GET` baca-saja tanpa mengirim identitas atau progres belajar — setelah terunduh, seluruh sesi belajar harian berjalan **100% offline** (`ACCESS_NETWORK_STATE` hanya mengecek Wi-Fi vs seluler agar pembaruan besar/seluler menunggu persetujuan Anda); (2) mengirim laporan crash/diagnostik terenkripsi ke Firebase Crashlytics; dan (3) mengunduh Paket Pengucapan Offline opsional (~361 MB) dari host file statis (Hugging Face dan GitHub untuk CMU Pronouncing Dictionary) hanya saat Anda menekan Unduh. Progres belajar dan rekaman suara tidak pernah dikirim.
 
 Aplikasi **tidak meminta** izin lokasi, kamera, kontak, maupun penyimpanan file eksternal.
 
