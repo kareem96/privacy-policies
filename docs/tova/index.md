@@ -1,6 +1,6 @@
 # Privacy Policy — Tova
 
-**Last updated:** December 2, 2026
+**Last updated:** December 3, 2026
 **App:** Tova (`com.kdev.lab.tova`)
 
 Tova ("the App") is an offline-first English learning application for Android. This Privacy Policy explains what information the App processes and how it is handled.
@@ -16,7 +16,7 @@ To provide adaptive spaced repetition (FSRS) and progress tracking, Tova stores 
 - Learning preferences (selected source language, UI language, theme mode, daily new-word target, sound effects toggle, and local reminder schedule).
 - Vocabulary review states (FSRS scheduling intervals), practice logs, streaks, and daily session progress.
 
-All data above remains on your device and is permanently removed when you clear app storage or uninstall the App. (If you enable Android system backup on your device, Android may back up standard app settings/database according to your device's backup settings; optional downloaded pronunciation model files are stored in Android's no-backup directory.)
+All data above remains on your device and is permanently removed when you clear app storage or uninstall the App. (If you enable Android system backup on your device, Android may back up standard app settings/database according to your device's backup settings; temporary content pack staging files and optional downloaded pronunciation model files are stored in Android's internal no-backup directory.)
 
 ## Crash Reporting (Firebase Crashlytics)
 
@@ -58,7 +58,7 @@ This policy may be updated if future versions introduce optional features such a
 
 # Kebijakan Privasi — Tova (Bahasa Indonesia)
 
-**Terakhir diperbarui:** 2 Desember 2026
+**Terakhir diperbarui:** 3 Desember 2026
 **Aplikasi:** Tova (`com.kdev.lab.tova`)
 
 Tova ("Aplikasi") adalah aplikasi belajar bahasa Inggris offline-first untuk Android. Kebijakan privasi ini menjelaskan data apa saja yang diproses Aplikasi dan bagaimana data tersebut ditangani.
